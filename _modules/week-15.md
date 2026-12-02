@@ -8,7 +8,7 @@ days:
       "**Exam Review**{: .label .label-exam} Final review problems released (optional)":
   - date: 2026-12-02
     events:
-      "**Lecture 37**{: .label .label-lec} Regression modeling with a categorical exposure":
+      "**Lecture 32**{: .label .label-lec} [Bootstraps and Permutations](https://ph142-ucb.github.io/fa26/src/lec/l32-boot-perm.pdf) [(Rmd)](https://raw.githubusercontent.com/ph142-ucb/fa26/main/src/lec/l32-boot-perm.Rmd)":
   - date: 2026-12-04
     events:
       "**Lecture 38**{: .label .label-lec} Final Exam Review":
