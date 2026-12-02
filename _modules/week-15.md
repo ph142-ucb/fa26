@@ -3,7 +3,7 @@ title: Week 15
 days:
   - date: 2026-11-30
     events:
-      "**Lecture 36**{: .label .label-lec} Non-parametric testing alternatives":
+      "**Lecture 31**{: .label .label-lec} [Comparison of many means (ANOVA)](https://ph142-ucb.github.io/fa26/src/lec/l31-anova.pdf) [(Student code Rmd)](https://raw.githubusercontent.com/ph142-ucb/fa26/main/src/lec/l31-student-code.Rmd)":
       "**Lab**{: .label .label-lab} Final Exam Review Session":
       "**Exam Review**{: .label .label-exam} Final review problems released (optional)":
   - date: 2026-12-02
