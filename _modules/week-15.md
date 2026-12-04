@@ -11,6 +11,6 @@ days:
       "**Lecture 32**{: .label .label-lec} [Bootstraps and Permutations](https://ph142-ucb.github.io/fa26/src/lec/l32-boot-perm.pdf) [(Rmd)](https://raw.githubusercontent.com/ph142-ucb/fa26/main/src/lec/l32-boot-perm.Rmd)":
   - date: 2026-12-04
     events:
-      "**Lecture**{: .label .label-lec} Final Exam Review":
+      "**Lecture 33**{: .label .label-lec} [Wrap-up and Final Exam Review](https://ph142-ucb.github.io/fa26/src/lec/l33-wrap-up.pdf) [(Student code Rmd)](https://raw.githubusercontent.com/ph142-ucb/fa26/main/src/lec/l33-student-code.Rmd)":
       "**Data Project**{: .label .label-proj} Part III Due":
 ---
